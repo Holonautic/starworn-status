@@ -1,0 +1,12 @@
+{
+  "maintenance": false,
+  "scheduled": false,
+  "title": "",
+  "message": "",
+  "services": {
+    "orbit": true,
+    "lobby": true,
+    "friends": true,
+    "website": true
+  }
+}
